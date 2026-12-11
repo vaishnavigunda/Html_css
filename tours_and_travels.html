@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        overflow-x: hidden;
+    }
+   
+    nav{
+        background-color: transparent;
+        background-color:rgb(23, 21, 21);
+        display: flex;
+        justify-content:space-between;
+        font-weight:700;
+        padding: 20px;
+        width: 100%;
+        position: sticky;
+        top: 0px;       
+    }
+    .nav-items{
+        display: inline-block;
+        margin-left:30px;
+    }
+    .nav-cls{
+        text-decoration: none;
+        color: rgb(140, 178, 190);
+        font-size:24px;
+    }
+    .nav-list {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+ @media only screen and (max-width:768px){
+        nav{
+            justify-content: flex-start;
+            background-color: transparent;
+            background-color: antiquewhite;
+        }
+        .nav-list{
+            flex-direction: column;
+            align-items: start;
+        }
+        .nav-items{
+            margin-left: 0;
+        }
+    }
+    .page1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .page1 img{
+        width:100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .head1{
+        margin-left:480px;
+        margin-top:10px;
+    }
+    
+    .page2>p{
+        text-align: justify;
+        width:950px;
+        margin-left: 150px;
+        line-height: 1.6;
+        font-size:18px;
+        margin-top: 40px;
+    }
+    .head2{
+        margin-top:20px;
+        margin-left: 520px;
+    }
+    .head3{
+        margin-top:30px;
+        margin-left:520px;
+
+    }
+
+    .container{
+        display: flex;
+        flex-direction: row;
+        justify-content:space-evenly;
+        margin-top: 70px;
+        background-color: transparent;
+        background-attachment:white;
+
+    }
+    .card{
+        width:250px;
+        border: 1px solid lightblue;
+        padding: 10px;
+        background-color: rgb(216, 231, 243);
+        border-radius: 10px;
+    }
+    .card-content{
+        text-align: justify;
+        line-height: 1.6;
+        font-size: 15px;
+    }
+    .card-content>button{
+        padding: 10px;
+        border-radius: 12px;
+        width:220px;
+        font-weight: 700;
+        color:black;
+        background-color: rgb(234, 233, 239);
+        margin-left: 10px;
+        
+    }
+    @media only screen and (max-width:600px){
+        .container{
+            flex-direction: column;
+            align-items: center;
+        }
+        .card{
+            margin-bottom: 20px;
+        }
+    }
+    .dropdown1{
+        display: none;
+        z-index:1;
+        position: absolute;
+
+    }
+    .dropdown:hover .dropdown1{
+        display: block;
+    }
+    .img1{
+        border-radius: 10px;
+    }
+    .dropdown1{
+        padding: 20px;
+        background-color: beige;
+        border: 1px solid rgb(240, 236, 236);
+        list-style: none;
+    }
+    .head4{
+        margin-left:550px ;
+        margin-top: 30px;
+    }
+
+    .container2{
+        display: flex;
+        flex-direction: row;
+        justify-content:space-evenly;
+        margin-top: 70px;
+        background-color: transparent;
+        background-attachment:white;
+
+    }
+    .card2{
+        width:250px;
+        border: 1px solid lightblue;
+        padding: 10px;
+        background-color: rgb(216, 231, 243);
+        border-radius: 10px;
+    }
+        .card-content2{
+        text-align: justify;
+        line-height: 1.6;
+        font-size: 15px;
+    }
+    .card-content>button{
+        padding: 10px;
+        border-radius: 12px;
+        width:220px;
+        font-weight: 700;
+        color:black;
+        background-color: rgb(234, 233, 239);
+        margin-left: 10px;
+        
+    }
+    .contact-item{
+        color: rgb(183, 162, 162);
+        margin-left: 1000px;
+    }
+    footer{
+        background-color: black;
+        padding:10px;
+    }
+
+</style>
+<body>
+    <nav>
+        <ul class="nav-list">
+            <li class="nav-items dropdown"><a href="#home" class="nav-cls">Home</a>
+             <ul class="dropdown1">
+                 <li class="d1"></li>
+                     <li class="d1"></li>
+                      <li class="d1"></li>
+                       <li class="d1"></li>
+                    
+                </ul> </li>
+            <li class="nav-items"><a href="#about" class="nav-cls">About</a>
+           <ul class="dropdown1">
+                    <li class="d1"></li>
+                     <li class="d1"></li>
+                      <li class="d1"></li>
+                       <li class="d1"></li>
+                    
+            </ul></li>
+            <li class="nav-items dropdown"><a href="#gallery" class="nav-cls">Gallery</a>
+           <ul class="dropdown1">
+                    <li class="d1"></li>
+                     <li class="d1"></li>
+                      <li class="d1"></li>
+                       <li class="d1"></li>
+                    
+                </ul></li>
+             <li class="nav-items dropdown"><i class="fa-solid fa-caret-down"></i><a href="#services" class="nav-cls">Services</a>
+                        <ul class="dropdown1">
+                    <li class="d1">Stays</li>
+                     <li class="d1">Travels</li>
+                      <li class="d1">Bookings</li>
+                       <li class="d1">camps</li>
+                    
+                </ul></li> 
+            <li class="nav-items dropdown"><a href="#contact" class="nav-cls">contact</a>
+           <ul class="dropdown1">
+                    <li class="d1"></li>
+                     <li class="d1"></li>
+                      <li class="d1"></li>
+                       <li class="d1"></li>
+                    
+                </ul></li>
+        </ul>
+    </nav>
+    <section id="home" class="sec1">
+        <h1 class="head1"> Welcome to Tourist Page </h1>
+
+        <div class="page1">
+            <img src="https://stateexpressindia.com/wp-content/uploads/2024/01/india_tour_packages.webp" 
+            width="1200px" height="600px" >
+        </div>
+        
+    </section>
+    <section id="about" class="sec1">
+        <div class="page2">
+             <h1 class="head2">About</h1>
+            <p>Travel has been a practice in all cultures, at all times, with reports and narratives handed down ever since the invention of writing. Historians, philosophers, geographers, preachers, pilgrims, individual adventurers, traders, and military explorers have shared observations, experiences, and judgment of being outside their familiar environment.
+
+Knowledge of the outside world escalating persons’ status and power induced sixteenth century European humanists to encourage young men of higher social strata to travel abroad, to historical centers of culture and...
+Travel has been a practice in all cultures, at all times, with reports and narratives handed down ever since the invention of writing. Historians, philosophers, geographers, preachers, pilgrims, individual adventurers, traders, and military explorers have shared observations, experiences, and judgment of being outside their familiar environment.
+
+Knowledge of the outside world escalating persons’ status and power induced sixteenth century European humanists to encourage young men of higher social strata to travel abroad, to historical centers of culture and...</p>
+
+        </div>
+    </section >
+    <section id="gallery" class="sec1">
+        <h1 class="head3">Gallery</h1>
+        <div class="container">
+            <div class="card">
+            <div class="card-hearder">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.cGN7J9rF-VnRkjfXSmpD2gHaF0?r=0&pid=Api&h=220&P=0"width="250px"
+                height="200px" class="img1"   >
+                <h3 class="card-title">Pondicherry</h3>
+         </div>
+                    <div class="card-content">
+                        <p>: Pondicherry is a beautiful coastal destination known for its French-style architecture, colourful streets, and peaceful beaches. It is a perfect place to enjoy seaside views, delicious food, and a relaxing atmosphere.</p>
+                               <dl>
+                                <dt>Price</dt>
+                                <dd>5000</dd>
+                                <dt>date</dt>
+                                <dd>05-1-2027</dd>
+                                <dt>duration</dt>
+                                <dd>4days</dd>
+
+                               </dl>
+                               <button type="submit">Book Now</button>
+                    </div>
+            </div>
+                        <div class="card">
+            <div class="card-hearder">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.DRWIgriuJU_FfpLOS5nTGgHaEo?r=0&pid=Api&h=220&P=0"width=250px
+                height="200px" class="img1"    >
+                <h3 class="card-title">Gokarna</h3>
+         </div>
+                    <div class="card-content">
+                        <p>Gokarna is a peaceful beach destination famous for its golden sandy beaches, beautiful sunsets, and relaxing surroundings. It is an ideal place for adventure and nature lovers. 
+                           </p>
+                               <dl>
+                                <dt>Price</dt>
+                                <dd>7000</dd>
+                                <dt>date</dt>
+                                <dd>19-12-2026</dd>
+                                <dt>duration</dt>
+                                <dd>5days</dd>
+
+                               </dl>
+                               <button type="submit">Book Now</button>
+                    </div>
+            </div>
+                        <div class="card">
+            <div class="card-hearder">
+                <img src="https://1.bp.blogspot.com/-pQKk2hfq1II/T7T0XTE0fVI/AAAAAAAAAgQ/BW_FJBzlYRs/s1600/v.JPG"width="250px"
+                height="200px"  class="img1"   >
+                <h3 class="card-title">Vizag</h3>
+         </div>
+                    <div class="card-content">
+                        <p>Vizag is a beautiful coastal city known for its scenic beaches, stunning hills, and peaceful atmosphere. It is a perfect destination to enjoy nature and spend quality time.
+                             
+                               <dl>
+                                <dt>Price</dt>
+                                <dd>5000</dd>
+                                <dt>date</dt>
+                                <dd>20-12-2026</dd>
+                                <dt>duration</dt>
+                                <dd>3days</dd>
+
+                               </dl>
+                               <button type="submit">Book Now</button>
+                    </div>
+            </div>
+                                    <div class="card">
+            <div class="card-hearder">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.nGcM5N9SXjCuMpDMy9kxzAHaE8?r=0&pid=Api&h=220&P=0"width="250px"
+                height="200px" class="img1"    >
+                <h3 class="card-title">Kerala</h3>
+         </div>
+                    <div class="card-content">
+                        <p>Kerala, known as God's Own Country, is famous for its green landscapes, beautiful backwaters, hill stations, and houseboats. It is a wonderful destination to experience nature and culture.</p>
+                               <dl>
+                                <dt>Price</dt>
+                                <dd>7000</dd>
+                                <dt>date</dt>
+                                <dd>17-12-2026</dd>
+                                <dt>duration</dt>
+                                <dd>4days</dd>
+
+                               </dl>
+                               <button type="submit">Book Now</button>
+                    </div>
+            </div>
+        </div>
+        
+    </section>
+    <section id="services">
+        <div class="page3"><br><br>
+            <h1 class="head4">Hotels</h1>
+            <div class="container2">
+                       <div class="card2">
+            <div class="card-hearder2">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.O2yup7I9ypiKHRsLWuvI1QHaE8?r=0&pid=Api&h=220&P=0" width="250px"
+                height="200px" class="img2"   >
+                <h3 class="hotel-titel">Stay Location</h3>
+         </div>
+                    <div class="card-content2">
+                        <p></p>
+                               <button type="submit">View more</button>
+                    </div>
+            </div>
+                                   <div class="card2">
+            <div class="card-hearder2">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.naHMlcyD3jg6WApSZPL8tQHaFj?r=0&pid=Api&h=220&P=0" width="250px"
+                height="200px" class="img2"   >
+                <h3 class="hotel-titel">Stay point</h3>
+         </div>
+                    <div class="card-content2">
+                        <p></p>
+                               <button type="submit">View more</button>
+                    </div>
+            </div>
+                                   <div class="card2">
+            <div class="card-hearder2">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.BztsVnQKJeFVoVhc3QxU4AHaEK?r=0&pid=Api&h=220&P=0" width="250px"
+                height="200px" class="img2"   >
+                <h3 class="hotel-titel">staying spot</h3>
+         </div>
+                    <div class="card-content2">
+                               <button type="submit">View more</button>
+                    </div>
+            </div>
+            </div>
+        </div>
+    </section>
+    <div>
+        <p></p><br><br>
+    </div>
+    <section id="contact">
+        <footer>
+        <div class="contact-item">
+            <p>Phone No:+91 xxxxxxxxxx</p>
+           <p> Mail:name@gmail.com</p>
+            <p>loction:Hyd</p>
+        <p style="color: red;"> @coprights </p>
+        </div>
+    </footer>
+    </section>
+</body>
+</html>

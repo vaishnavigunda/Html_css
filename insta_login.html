@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <title>Instalogin</title>
+</head>
+<style>
+    body{
+        background-color: #171515;
+        font-family: Arial, sans-serif;
+        overflow-x: hidden;
+        width: 100%;
+    }
+    #page{
+         display:flex;
+         flex-direction: row;
+         
+    }
+    #page{
+        background-color: rgb(70, 66, 66);
+    }
+    .right{
+        width:40%;
+        margin-left: 75px;
+        margin-top:100px;
+    }
+    .right>h3{
+        font-size: medium;
+        font-weight: 700;
+        font-family: Arial,  sans-serif;
+    }
+    form{
+        width:500px
+    }
+        input{
+         width:450px;
+         padding:18px;
+         border-radius:18px;
+         border:1px solid gray;
+         background-color: transparent;
+         margin-top: 14px;
+         font:Arial, sans-serif;
+         font-size:18px;
+    }
+    h3{
+        color: aliceblue;
+        font-family: Arial, sans-serif;
+        font-size: 24px;
+        font-weight: bold;
+        font-style: normal;
+    }
+    .log-btn{
+        width:490px;
+        padding:14px;
+        border-radius:22px;
+        background-color: transparent;
+        background-color: #0064e0;
+        color: aliceblue;
+        border:none;
+        margin-top:15px;
+        font-weight:700;
+        font-size:18px;
+        
+    }
+    .log-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+    h4{
+        color: aliceblue;
+        text-decoration: none;
+        margin-left:150px;
+        font-size:16px;
+    }
+    .fb-btn{
+        width:490px;
+        padding:14px;
+        border-radius: 22px;
+        background-color: transparent;
+        color: aliceblue;
+        border: 1px solid aliceblue;
+        font-size:18px;
+    }
+    .fa-brands{
+        color: #0064e0;
+    }
+    .new-btn{
+        width:490px;
+        padding:14px;
+        border-radius:22px;
+        background-color: transparent;
+        color:  #0064e0;
+        border: 1px solid #0064e0;
+        font-size:18px;
+    }
+    .left{
+        width: 50%;
+        background-color: #171515;
+        border:1px solid black;
+    } 
+    .left>.img1{
+        margin-left: 30px ;
+        margin-top: 50px;
+    }
+    .left>h1{
+        font-family: Arial, sans-serif;
+        font-size:32px;
+        margin-left:68px;
+        width:470px;
+    }
+    .left>h2{
+        font-family: Arial, sans-serif;
+        font-size:28px;
+        margin-left:100px;
+        width:470px;
+        color: azure;
+
+    }
+    .img2{
+        margin-left:150px;
+    }
+    .left>h2{
+        background: linear-gradient(to right, white,#ff00cc,
+        #ff6600,
+        #ffcc00,
+        #ff00cc);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+         -webkit-text-fill-color: transparent;
+        background-color: transparent;
+        
+    }
+
+</style>
+<body>
+    <section id="page">
+    <div class="left">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/065/386/540/small_2x/instagram-letter-logo-icon-ig-app-transparent-background-premium-social-media-design-for-digital-download-free-png.png"
+         alt="img" class="img1" height="65" width="65"><br>
+         <br>
+        <h1>See everyday moments from </h1>
+        <h2>your close friends.</h2>
+
+        <img src="instaimg.png"alt="img" class="img2" height="320" width="320">
+    </div>
+        <div class="right">
+        <h3>Log in to instagram</h3>
+        <form action="">
+            <input type="text" name="" placeholder="Mobile number,username,email address"><br>
+            <input type="password" name="" id="" placeholder="Password"><br><br>
+            <button type="submit" class="log-btn" disabled>Log in</button>
+            <h4>forgotten password?</h4>
+            <br>
+            <button type="submit" class="fb-btn"><i class="fa-brands fa-facebook"></i>  Log in with Facebook</button><br>
+            <br>
+            <button type="submit" class="new-btn">Create new account</button>
+        </form>
+    </div>
+    </section>
+    
+</body>
+</html>
